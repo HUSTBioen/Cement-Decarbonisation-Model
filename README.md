@@ -1,0 +1,1 @@
+Source data for the paper entitled "Deep Decarbonization of Clinker Production through CO2 Utilization and Renewable Electricity in China: From System-Level Feasibility to National Deployment Potential" published in the Environmental Science & Technology journal.
